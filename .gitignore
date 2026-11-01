@@ -1,0 +1,23 @@
+# Executables
+*.out
+a.out
+
+# Object files
+*.o
+
+# Build output
+build/
+bin/
+
+# Debug files
+*.core
+core
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE files
+.vscode/
+.idea/

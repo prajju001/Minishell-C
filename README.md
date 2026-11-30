@@ -104,8 +104,8 @@ minishell/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <YOUR_PROJECT_DIRECTORY>
+git clone https://github.com/prajju001/Minishell-C
+cd https://github.com/prajju001/Minishell-C
 ```
 
 ### 2. Compile the source code
